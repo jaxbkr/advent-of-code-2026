@@ -2,7 +2,7 @@
 
 This repository will contain my solutions for AoC 2026 written in Python.
 
-[-] Day 1: Dusty Shed
+[Complete] Day 1: Dusty Shed
 
 [-] Day 2: Fulminating Farmland
 
